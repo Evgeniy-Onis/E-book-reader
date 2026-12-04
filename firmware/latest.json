@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "version_str": "1.1.0",
+  "file": "update_v2.enc",
+  "size": 1007552,
+  "sha256": "ef55f7a7bc768617befab692c36ade7e9bd99d1474068d75bb8b87f1d26f4dfa",
+  "min_batt": 30,
+  "key_gen": 1,
+  "notes": "тест OTA"
+}
