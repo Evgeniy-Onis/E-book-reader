@@ -1,0 +1,10 @@
+{
+  "version": 4,
+  "version_str": "1.2.0",
+  "file": "update_v4.enc",
+  "size": 1010816,
+  "sha256": "8999fa000317c8772bc314bd6e8781735899e2ead3691993bb9c6415b9a4a4cc",
+  "min_batt": 30,
+  "key_gen": 1,
+  "notes": "исправление обновы"
+}
